@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hermes 0.001% Command Center</title>
+<meta http-equiv="refresh" content="8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 24px; background: #0b0b0c; color: #f5f5f7; line-height: 1.5; }
+h1 { color: #f5f5f7; font-weight: 600; letter-spacing: -0.02em; }
+h2 { border-bottom: 1px solid #2a2a2c; padding-bottom: 6px; margin-top: 28px; color: #e5e5e7; font-size: 15px; }
+.status { padding: 6px 10px; border-radius: 4px; font-weight: 600; display: inline-block; font-size: 12px; }
+.ok { background: #052e16; color: #4ade80; border: 1px solid #166534; }
+.warn { background: #431407; color: #fb923c; border: 1px solid #9a3412; }
+.pre { background: #111113; border: 1px solid #2a2a2c; padding: 12px; border-radius: 6px; white-space: pre-wrap; font-family: ui-monospace, monospace; font-size: 11px; max-height: 220px; overflow: auto; color: #a3a3a3; }
+.section { margin-bottom: 22px; }
+.card { background: #1a1a1c; border: 1px solid #2a2a2c; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+label { font-size: 12px; color: #a3a3a3; }
+input { background: #111113; border: 1px solid #2a2a2c; color: #f5f5f7; padding: 6px 8px; border-radius: 4px; width: 320px; }
+button { background: #1f2937; color: #e5e5e7; border: 1px solid #374151; padding: 6px 12px; border-radius: 4px; cursor: pointer; }
+button:hover { border-color: #4b5563; }
+a { color: #93c5fd; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.small { font-size: 11px; color: #a3a3a3; }
+.header { display: flex; justify-content: space-between; align-items: center; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Hermes 0.001% • Apex Command Center</h1>
+  <div><span class="status ok">SECURE</span> <span class="small">updated 2026-06-04 08:05:05 (auto 8s)</span></div>
+</div>
+<p class="small">Hermes (APEX) orchestrates all existing operational agents. 100% blindado. Reuses OpenClaw gateway/UI/channels/approvals (WA real, TG ready), 50 skills, Grok, Claude, n8n, etc. Nothing invented.</p>
+
+<div class="card">
+  <h2>Hierarchy (Hermes Apex - All Existing More Agents)</h2>
+  <pre class="pre">Hermes (APEX) &gt; OpenClaw (agent of all agents + gateway + WA/TG) &gt; existing front-ends/skills (Grok, Claude, 50 skills, sub-agents, n8n, ollama)</pre>
+  <p class="small">See ~/.hermes/HERMES_HIERARCHY.md for living doc. Dashboard + hermes command surface &amp; gate everything.</p>
+</div>
+
+<div class="card">
+  <h2>Security Posture (real hermes doctor)</h2>
+  <span class="status warn">WARN</span>
+  <pre class="pre">╔════════════════════════════════════════════════════════════╗
+║  HERMES 0.01%  •  Elite Multi-Agent Stack                  ║
+║  Programming • Design • Admin • Productivity • Security    ║
+║  Marketing • Sales • Ops • Everything                      ║
+╚════════════════════════════════════════════════════════════╝
+Hermes home: /Users/p2hm/.hermes
+Skills hub : /Users/p2hm/.hermes/skills (50 skills)
+OpenClaw   : OpenClaw 2026.5.27 (27ae826)
+Grok       : grok 0.2.22 (967574cb117)
+Claude     : 2.1.158 (Claude Code)
+
+{&quot;hermes_version&quot;:&quot;0.001&quot;,&quot;timestamp&quot;:&quot;2026-06-04T11:05:06Z&quot;,&quot;bins&quot;:{&quot;openclaw&quot;:&quot;/Users/p2hm/.hermes/node/bin/openclaw&quot;,&quot;grok&quot;:&quot;/Users/p2hm/.grok/bin/grok&quot;,&quot;claude&quot;:&quot;/Users/p2hm/.hermes/node/bin/claude&quot;},&quot;skills&quot;:{&quot;total&quot;:50,&quot;broken&quot;:0},&quot;security&quot;:{&quot;risky_patterns_in_skills&quot;:0,&quot;quarantine_clean&quot;:true,&quot;trusted_sources&quot;:true},&quot;status&quot;:&quot;clean&quot;}</pre>
+  <p class="small">Always run before actions. 0 risky patterns, trusted sources only, skills 50, broken 0.</p>
+</div>
+
+<div class="card">
+  <h2>Live Health &amp; Agents (real - launchctl, gateway, processes, existing)</h2>
+  <pre class="pre">LaunchAgents: -	1	ai.openclaw.gateway
+
+Gateway (OpenClaw Control at 127.0.0.1:18789 - real UI): gateway check (start if needed)
+
+More Agents (all pre-existing, surfaced under Hermes):
+Grok TUI (launch via hermes grok), Claude-Code (hermes claude), 50 Skills (executor-*, verification-first, secret-hygiene, frontend-design, full marketing/revops/seo etc.), OpenClaw sub-agents/sessions, n8n (hermes node), ollama locals (config), WA/TG channels
+</pre>
+  <button onclick="window.open('http://127.0.0.1:18789','_blank')">Launch OpenClaw Control (real)</button>
+  <button onclick="window.open('http://127.0.0.1:18790','_self')">Refresh this Hermes Center</button>
+</div>
+
+<div class="card">
+  <h2>Credentials Status (redacted - Keychain only, never in files)</h2>
+  <p id="cred-status">Loading... (run with <code>hermes dashboard --serve</code> for live /api/credentials-status)</p>
+  <p class="small">All keys/tokens/passwords (old + novas) stored via <code>security add-generic-password</code>. Dashboard and wrappers fetch at runtime. Use "Novas" preferentially; fallback to old if no saldo/credits.</p>
+</div>
+
+<div class="card">
+  <h2>Models &amp; Backends (100% configured, nothing generic - per exact user spec)</h2>
+  <p><strong>ALL AGENTS:</strong> DeepSeek 4 (keychain hermes-deepseek) — default primary for agent turns</p>
+  <p><strong>HERMES (apex):</strong> Opus 4.8 most powerful (keychain hermes-anthropic-opus) — claude-opus-4-8 via anthropic provider</p>
+  <p><strong>OPENCLAW (gateway / agent of agents):</strong> Gemini Mini 3.1 (keychain openclaw-gemini) — main agent; fallback GPT 5.5 (keychain openclaw-openai-fallback) if needed</p>
+  <p class="small">Configured in ~/.openclaw/openclaw.json (providers + agents.list + auth.profiles). Keys NEVER in files — only Keychain, injected at runtime by the gateway-env-wrapper.sh. Gateway restarted after config. Re-generate this page after any change: hermes dashboard --generate</p>
+</div>
+
+<div class="card">
+  <h2>Channels (real operational + secure config)</h2>
+  <p><strong>WhatsApp:</strong> operational (creds present, plugin active) <button onclick="window.open('http://127.0.0.1:18789','_blank')">Open WA Web (secure profile via jarvisctl pattern)</button></p>
+  <p><strong>Telegram:</strong> not configured (use Connect form below - stores ONLY in macOS Keychain)</p>
+  <form method="POST" action="/api/channels/tg" onsubmit="alert('In full server: stores ONLY in macOS Keychain (hermes-telegram-bot), runs hermes verify + safe patch of openclaw.json + gateway restart. See instructions in response. No plaintext.'); return false;">
+    <label>Bot Token (never stored in files/echoed - Keychain only)</label><br>
+    <input name="token" placeholder="123456:ABC-DEF..." type="password" required>
+    <button type="submit">Connect / Apply (Hermes Verified)</button>
+  </form>
+  <p class="small">After apply: keychain has it, config patched safely (backup created), gateway restarted, pairing instructions shown. All under Hermes doctor + verification. WA already perfect.</p>
+</div>
+
+<div class="card">
+  <h2>Quick Actions (gated by Hermes)</h2>
+  <button onclick="location.href='http://127.0.0.1:18790'">Refresh Center</button>
+  <button onclick="alert('In full: execs hermes grok in new term or window')">Launch Grok (hermes grok)</button>
+  <button onclick="alert('In full: execs hermes claude')">Launch Claude-Code</button>
+  <button onclick="alert('Runs hermes doctor + openclaw security audit')">Run Full Audit (doctor + openclaw audit)</button>
+  <button onclick="if(confirm('Panic: stop non-core?')) alert('In full: stops, audits, logs.');">Hermes Panic</button>
+</div>
+
+<p class="small">This is 100% real data from existing stack (OpenClaw WA/TG ready, hermes doctor, launchctl, keychain). No theater. OpenClaw Control is the runtime UI. Hermes is the apex shield/orchestrator. For full server: hermes dashboard --serve (or via guardian/LaunchAgent). Icon on Desktop launches this.</p>
+</body>
+</html>

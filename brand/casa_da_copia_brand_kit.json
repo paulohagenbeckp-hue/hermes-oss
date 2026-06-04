@@ -1,0 +1,70 @@
+{
+  "empresa": "Casa da Cópia",
+  "site": "casadacopia.com.br",
+  "cores_principais": [
+    {
+      "nome": "Azul principal",
+      "hex": "#2E3192",
+      "rgb": "rgb(46,49,146)",
+      "cmyk": "cmyk(100,100,0,0)"
+    },
+    {
+      "nome": "Cyan",
+      "hex": "#00AEEF",
+      "rgb": "rgb(0,174,239)",
+      "cmyk": "cmyk(100,0,0,0)"
+    },
+    {
+      "nome": "Verde",
+      "hex": "#00A651",
+      "rgb": "rgb(0,166,81)",
+      "cmyk": "cmyk(100,0,100,0)"
+    },
+    {
+      "nome": "Amarelo",
+      "hex": "#FFF200",
+      "rgb": "rgb(255,242,1)",
+      "cmyk": "cmyk(0,0,100,0)"
+    },
+    {
+      "nome": "Laranja",
+      "hex": "#F58220",
+      "rgb": "rgb(245,130,32)",
+      "cmyk": "cmyk(0,60,100,0)"
+    },
+    {
+      "nome": "Vermelho",
+      "hex": "#ED1C24",
+      "rgb": "rgb(237,28,36)",
+      "cmyk": "cmyk(0,100,100,0)"
+    },
+    {
+      "nome": "Preto",
+      "hex": "#231F20",
+      "rgb": "rgb(35,31,32)",
+      "cmyk": "cmyk(0,0,0,100)"
+    }
+  ],
+  "cores_digitais": [
+    {
+      "hex": "#0077FF",
+      "rgb": "rgb(0,119,255)"
+    },
+    {
+      "hex": "#003CFF",
+      "rgb": "rgb(0,60,255)"
+    },
+    {
+      "hex": "#FFF200",
+      "rgb": "rgb(255,242,1)"
+    }
+  ],
+  "versoes_marca": [
+    "Principal - Horizontal",
+    "Secundária - Vertical",
+    "Negativa"
+  ],
+  "tipografia": "Ver seção TIPOGRAFIA no manual completo (comunicação, marca gráfica, confecções, quadros)",
+  "fonte": "Manual de Identidade Visual - Casa da Cópia (extraído 2026-06)",
+  "regras": "Consulte o PDF original e o txt extraído para espaçamento, proporção, não usar, aplicações em fundo colorido/fotografia, etc."
+}
