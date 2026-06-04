@@ -1,5 +1,19 @@
 #!/bin/zsh
 # Hermes - 0.001% Apex Elite Agent Stack (top of hierarchy)
+#
+# This is the hardened local installation of the 100% open source Hermes OSS project.
+# Repo (MIT, no limitations): https://github.com/paulohagenbeckp-hue/hermes-oss
+# 
+# Security model: 99.9% local blind (everything in macOS Keychain, strict perms 700/600,
+# file integrity hashes, secret-leak scans in custom files, localhost-only services,
+# enhanced doctor checks on every run).
+#
+# 100% open source, no limitations: full control over model routing ("Novas" preferred,
+# graceful fallback), can run 100% with open models via Ollama, the glue (this script,
+# dashboard, extractors) is fully yours and auditable.
+#
+# See the repo README for philosophy, installation on new machines, and how to stay
+# as close to 99,9% as possible while having zero artificial limits.
 # CEO: Hermes (security gate, skills master, cross-orchestrator, 0.001% verifier using best-of-n + verification-first + secret-hygiene + executors + "APROVO" model)
 # COO / "agent of all agents": OpenClaw (gateway + channels + runtime + approvals + "OpenClaw Control" UI)
 # All front-ends & more agents (existing only, nothing invented): Grok TUI, Claude-Code, 50 skills (as specialists), sub-agents, n8n, ollama locals, WA/TG channels.
@@ -320,7 +334,7 @@ def get_models_config():
 class H(http.server.SimpleHTTPRequestHandler):
     def do_GET(self):
         if self.path.startswith('/api/health'):
-            out = subprocess.getoutput('$HOME/bin/hermes doctor --json 2>/dev/null || echo \'{"status":"warn"}\'')
+            out = subprocess.getoutput('/Users/p2hm/bin/hermes doctor --json 2>/dev/null || echo \'{"status":"warn"}\'')
             self.send_response(200); self.send_header('Content-type','application/json'); self.end_headers()
             self.wfile.write(out.encode())
         elif self.path.startswith('/api/agents'):
