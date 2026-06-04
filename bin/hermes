@@ -57,6 +57,7 @@ load_hermes_keys() {
   export GEMINI_API_KEY=$(security find-generic-password -s google-ai-studio -a default -w 2>/dev/null || security find-generic-password -s openclaw-gemini -a default -w 2>/dev/null || echo "")
   export OPENAI_API_KEY=$(security find-generic-password -s openai-codex-5.3 -a default -w 2>/dev/null || security find-generic-password -s openai-proj-vj -a default -w 2>/dev/null || echo "")
   export XAI_API_KEY=$(security find-generic-password -s xai-grok-new -a default -w 2>/dev/null || security find-generic-password -s xai-grok-old -a default -w 2>/dev/null || echo "")
+  export KIMI_API_KEY=$(security find-generic-password -s kimi-api -a default -w 2>/dev/null || echo "")
 
   # Other important services (redacted status only in dashboard)
   export ELEVENLABS_API_KEY=$(security find-generic-password -s elevenlabs-api -a default -w 2>/dev/null || echo "")
@@ -357,8 +358,8 @@ class H(http.server.SimpleHTTPRequestHandler):
                 "zapier-mcp-url", "vercel-token", "stripe-live-secret", "huggingface-blwl",
                 "openrouter-new", "perplexity-new", "supabase-hagenbeck-new-key", "n8n-api",
                 "clay-api", "qwen-alibaba", "apollo-api", "kimi-api",
-                "telegram-hagenbeck-bot", "telegram-flightsniper-bot", "telegram-p2hm-bot",
-                "vultr-hagenbeck-ip", "melhor-envio-cdc"
+                "telegram-hagenbeck-bot", "telegram-flightsniper-bot", "telegram-p2hm-bot", "telegram-openclaw-newera",
+                "vultr-hagenbeck-ip", "melhor-envio-cdc", "glm-5-api", "ollama-token"
             ]
             status = {}
             for s in services:

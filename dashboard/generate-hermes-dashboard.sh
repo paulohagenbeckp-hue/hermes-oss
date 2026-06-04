@@ -100,6 +100,14 @@ a:hover { text-decoration: underline; }
 </div>
 
 <div class="card">
+  <h2>Models &amp; Backends (100% configured, nothing generic - Kimi Claw + Max Hermes)</h2>
+  <p><strong>ALL AGENTS:</strong> DeepSeek 4 (keychain deepseek-new) — default primary for agent turns</p>
+  <p><strong>HERMES (apex, Max):</strong> Opus 4.8 most powerful (keychain claude-anthropic-new-*) — claude-opus-4-8 via anthropic. Can route to Kimi or Grok for specific tasks.</p>
+  <p><strong>OPENCLAW (gateway / agent of agents, Kimi Claw):</strong> Gemini Mini 3.1 (keychain google-ai-studio) — main; Kimi 2.5 (keychain kimi-api, moonshot-v1-128k) available as dedicated "Kimi Claw" profile; fallback GPT 5.5 (keychain openai-codex-5.3); also xAI Grok (keychain xai-grok-new)</p>
+  <p class="small">Configured in ~/.openclaw/openclaw.json (providers + agents.list + auth.profiles, including dedicated "hermes" and "kimi" profiles). Keys NEVER in files — only Keychain, injected at runtime by the gateway-env-wrapper.sh and hermes load_hermes_keys. Gateway restarted after each config change. Re-generate: hermes dashboard --generate. Use "Kimi Claw" for Claw-internal Kimi power, Max Hermes for apex orchestration with best available (DeepSeek / Claude Opus / Kimi / Grok / Gemini / GPT).</p>
+</div>
+
+<div class="card">
   <h2>Security Posture (real hermes doctor)</h2>
   <span class="status $( [ "$DOCTOR_STATUS" = "clean" ] && echo ok || echo warn )">$(echo "$DOCTOR_STATUS" | tr '[:lower:]' '[:upper:]')</span>
   <pre class="pre">$(escape "$DOCTOR_JSON")</pre>

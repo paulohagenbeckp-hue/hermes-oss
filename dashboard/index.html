@@ -28,7 +28,7 @@ a:hover { text-decoration: underline; }
 <body>
 <div class="header">
   <h1>Hermes 0.001% • Apex Command Center</h1>
-  <div><span class="status ok">SECURE</span> <span class="small">updated 2026-06-04 08:05:05 (auto 8s)</span></div>
+  <div><span class="status ok">SECURE</span> <span class="small">updated 2026-06-04 08:10:44 (auto 8s)</span></div>
 </div>
 <p class="small">Hermes (APEX) orchestrates all existing operational agents. 100% blindado. Reuses OpenClaw gateway/UI/channels/approvals (WA real, TG ready), 50 skills, Grok, Claude, n8n, etc. Nothing invented.</p>
 
@@ -36,6 +36,14 @@ a:hover { text-decoration: underline; }
   <h2>Hierarchy (Hermes Apex - All Existing More Agents)</h2>
   <pre class="pre">Hermes (APEX) &gt; OpenClaw (agent of all agents + gateway + WA/TG) &gt; existing front-ends/skills (Grok, Claude, 50 skills, sub-agents, n8n, ollama)</pre>
   <p class="small">See ~/.hermes/HERMES_HIERARCHY.md for living doc. Dashboard + hermes command surface &amp; gate everything.</p>
+</div>
+
+<div class="card">
+  <h2>Models &amp; Backends (100% configured, nothing generic - Kimi Claw + Max Hermes)</h2>
+  <p><strong>ALL AGENTS:</strong> DeepSeek 4 (keychain deepseek-new) — default primary for agent turns</p>
+  <p><strong>HERMES (apex, Max):</strong> Opus 4.8 most powerful (keychain claude-anthropic-new-*) — claude-opus-4-8 via anthropic. Can route to Kimi or Grok for specific tasks.</p>
+  <p><strong>OPENCLAW (gateway / agent of agents, Kimi Claw):</strong> Gemini Mini 3.1 (keychain google-ai-studio) — main; Kimi 2.5 (keychain kimi-api, moonshot-v1-128k) available as dedicated "Kimi Claw" profile; fallback GPT 5.5 (keychain openai-codex-5.3); also xAI Grok (keychain xai-grok-new)</p>
+  <p class="small">Configured in ~/.openclaw/openclaw.json (providers + agents.list + auth.profiles, including dedicated "hermes" and "kimi" profiles). Keys NEVER in files — only Keychain, injected at runtime by the gateway-env-wrapper.sh and hermes load_hermes_keys. Gateway restarted after each config change. Re-generate: hermes dashboard --generate. Use "Kimi Claw" for Claw-internal Kimi power, Max Hermes for apex orchestration with best available (DeepSeek / Claude Opus / Kimi / Grok / Gemini / GPT).</p>
 </div>
 
 <div class="card">
@@ -52,7 +60,7 @@ OpenClaw   : OpenClaw 2026.5.27 (27ae826)
 Grok       : grok 0.2.22 (967574cb117)
 Claude     : 2.1.158 (Claude Code)
 
-{&quot;hermes_version&quot;:&quot;0.001&quot;,&quot;timestamp&quot;:&quot;2026-06-04T11:05:06Z&quot;,&quot;bins&quot;:{&quot;openclaw&quot;:&quot;/Users/p2hm/.hermes/node/bin/openclaw&quot;,&quot;grok&quot;:&quot;/Users/p2hm/.grok/bin/grok&quot;,&quot;claude&quot;:&quot;/Users/p2hm/.hermes/node/bin/claude&quot;},&quot;skills&quot;:{&quot;total&quot;:50,&quot;broken&quot;:0},&quot;security&quot;:{&quot;risky_patterns_in_skills&quot;:0,&quot;quarantine_clean&quot;:true,&quot;trusted_sources&quot;:true},&quot;status&quot;:&quot;clean&quot;}</pre>
+{&quot;hermes_version&quot;:&quot;0.001&quot;,&quot;timestamp&quot;:&quot;2026-06-04T11:10:45Z&quot;,&quot;bins&quot;:{&quot;openclaw&quot;:&quot;/Users/p2hm/.hermes/node/bin/openclaw&quot;,&quot;grok&quot;:&quot;/Users/p2hm/.grok/bin/grok&quot;,&quot;claude&quot;:&quot;/Users/p2hm/.hermes/node/bin/claude&quot;},&quot;skills&quot;:{&quot;total&quot;:50,&quot;broken&quot;:0},&quot;security&quot;:{&quot;risky_patterns_in_skills&quot;:0,&quot;quarantine_clean&quot;:true,&quot;trusted_sources&quot;:true},&quot;status&quot;:&quot;clean&quot;}</pre>
   <p class="small">Always run before actions. 0 risky patterns, trusted sources only, skills 50, broken 0.</p>
 </div>
 
