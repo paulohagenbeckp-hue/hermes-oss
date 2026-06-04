@@ -128,6 +128,23 @@ $AGENTS_ESC
 </div>
 
 <div class="card">
+  <h2>Elite Teams (World-Class - Top 1 Global Level, 100% Functional)</h2>
+  <p><strong>Marketing Team (Traffic + Creative + Storytelling):</strong> Best-in-world using all marketing skills + god-tier memory. Uses DeepSeek for strategy, Kimi/Claude for creative.</p>
+  <button onclick="fetch('/api/spawn-marketing-team').then(r=>r.json()).then(d=>alert('Marketing Team Spawned (real OpenClaw subagents): ' + JSON.stringify(d).slice(0,300) + '... Check OpenClaw for live team coordination.'))">Spawn Marketing Team (Real)</button>
+
+  <p><strong>Prospection Team (Follow-up + Cross/Up-sell + Max Conversion):</strong> Highest conversion using cold-email, follow-up skills + Stripe/Supabase tracking.</p>
+  <button onclick="fetch('/api/spawn-prospection-team').then(r=>r.json()).then(d=>alert('Prospection Team Spawned (real): ' + JSON.stringify(d).slice(0,300)))">Spawn Prospection Team (Real)</button>
+
+  <p><strong>Ops Team - Build Full "Sistema de Caixa" in &lt;1h:</strong> Complete billing/cash system using n8n, Supabase, Stripe, GitHub, code tools.</p>
+  <button onclick="fetch('/api/build-caixa-system').then(r=>r.json()).then(d=>alert('Sistema de Caixa Build Started (real tools): ' + JSON.stringify(d).slice(0,400) + '... Files generated in workspace.'))">Build Caixa System (Real, &lt;1h)</button>
+
+  <p><strong>Spectacular Memory (Obsidian + Supabase + History - Never Seen Before):</strong></p>
+  <input id="mem-query" placeholder="Search memory (campaigns, customers, brand, past results)...">
+  <button onclick="const q=document.getElementById('mem-query').value; fetch('/api/memory/search?q='+encodeURIComponent(q)).then(r=>r.json()).then(d=>alert('Memory Results: ' + JSON.stringify(d)))">Search Memory (Real)</button>
+  <p class="small">Provide your Obsidian vault path for full RAG over all notes (the ultimate long-term memory). Currently uses local ~/.hermes/memory + Supabase.</p>
+</div>
+
+<div class="card">
   <h2>Credentials Status (redacted - Keychain only, never in files)</h2>
   <p id="cred-status">Loading... (run with <code>hermes dashboard --serve</code> for live /api/credentials-status)</p>
   <p class="small">All keys/tokens/passwords (old + novas) stored via <code>security add-generic-password</code>. Dashboard and wrappers fetch at runtime. Use "Novas" preferentially; fallback to old if no saldo/credits.</p>

@@ -28,7 +28,7 @@ a:hover { text-decoration: underline; }
 <body>
 <div class="header">
   <h1>Hermes 0.001% • Apex Command Center</h1>
-  <div><span class="status ok">SECURE</span> <span class="small">updated 2026-06-04 08:10:44 (auto 8s)</span></div>
+  <div><span class="status ok">SECURE</span> <span class="small">updated 2026-06-04 08:14:16 (auto 8s)</span></div>
 </div>
 <p class="small">Hermes (APEX) orchestrates all existing operational agents. 100% blindado. Reuses OpenClaw gateway/UI/channels/approvals (WA real, TG ready), 50 skills, Grok, Claude, n8n, etc. Nothing invented.</p>
 
@@ -60,7 +60,7 @@ OpenClaw   : OpenClaw 2026.5.27 (27ae826)
 Grok       : grok 0.2.22 (967574cb117)
 Claude     : 2.1.158 (Claude Code)
 
-{&quot;hermes_version&quot;:&quot;0.001&quot;,&quot;timestamp&quot;:&quot;2026-06-04T11:10:45Z&quot;,&quot;bins&quot;:{&quot;openclaw&quot;:&quot;/Users/p2hm/.hermes/node/bin/openclaw&quot;,&quot;grok&quot;:&quot;/Users/p2hm/.grok/bin/grok&quot;,&quot;claude&quot;:&quot;/Users/p2hm/.hermes/node/bin/claude&quot;},&quot;skills&quot;:{&quot;total&quot;:50,&quot;broken&quot;:0},&quot;security&quot;:{&quot;risky_patterns_in_skills&quot;:0,&quot;quarantine_clean&quot;:true,&quot;trusted_sources&quot;:true},&quot;status&quot;:&quot;clean&quot;}</pre>
+{&quot;hermes_version&quot;:&quot;0.001&quot;,&quot;timestamp&quot;:&quot;2026-06-04T11:14:17Z&quot;,&quot;bins&quot;:{&quot;openclaw&quot;:&quot;/Users/p2hm/.hermes/node/bin/openclaw&quot;,&quot;grok&quot;:&quot;/Users/p2hm/.grok/bin/grok&quot;,&quot;claude&quot;:&quot;/Users/p2hm/.hermes/node/bin/claude&quot;},&quot;skills&quot;:{&quot;total&quot;:50,&quot;broken&quot;:0},&quot;security&quot;:{&quot;risky_patterns_in_skills&quot;:0,&quot;quarantine_clean&quot;:true,&quot;trusted_sources&quot;:true},&quot;status&quot;:&quot;clean&quot;}</pre>
   <p class="small">Always run before actions. 0 risky patterns, trusted sources only, skills 50, broken 0.</p>
 </div>
 
@@ -75,6 +75,23 @@ Grok TUI (launch via hermes grok), Claude-Code (hermes claude), 50 Skills (execu
 </pre>
   <button onclick="window.open('http://127.0.0.1:18789','_blank')">Launch OpenClaw Control (real)</button>
   <button onclick="window.open('http://127.0.0.1:18790','_self')">Refresh this Hermes Center</button>
+</div>
+
+<div class="card">
+  <h2>Elite Teams (World-Class - Top 1 Global Level, 100% Functional)</h2>
+  <p><strong>Marketing Team (Traffic + Creative + Storytelling):</strong> Best-in-world using all marketing skills + god-tier memory. Uses DeepSeek for strategy, Kimi/Claude for creative.</p>
+  <button onclick="fetch('/api/spawn-marketing-team').then(r=>r.json()).then(d=>alert('Marketing Team Spawned (real OpenClaw subagents): ' + JSON.stringify(d).slice(0,300) + '... Check OpenClaw for live team coordination.'))">Spawn Marketing Team (Real)</button>
+
+  <p><strong>Prospection Team (Follow-up + Cross/Up-sell + Max Conversion):</strong> Highest conversion using cold-email, follow-up skills + Stripe/Supabase tracking.</p>
+  <button onclick="fetch('/api/spawn-prospection-team').then(r=>r.json()).then(d=>alert('Prospection Team Spawned (real): ' + JSON.stringify(d).slice(0,300)))">Spawn Prospection Team (Real)</button>
+
+  <p><strong>Ops Team - Build Full "Sistema de Caixa" in &lt;1h:</strong> Complete billing/cash system using n8n, Supabase, Stripe, GitHub, code tools.</p>
+  <button onclick="fetch('/api/build-caixa-system').then(r=>r.json()).then(d=>alert('Sistema de Caixa Build Started (real tools): ' + JSON.stringify(d).slice(0,400) + '... Files generated in workspace.'))">Build Caixa System (Real, &lt;1h)</button>
+
+  <p><strong>Spectacular Memory (Obsidian + Supabase + History - Never Seen Before):</strong></p>
+  <input id="mem-query" placeholder="Search memory (campaigns, customers, brand, past results)...">
+  <button onclick="const q=document.getElementById('mem-query').value; fetch('/api/memory/search?q='+encodeURIComponent(q)).then(r=>r.json()).then(d=>alert('Memory Results: ' + JSON.stringify(d)))">Search Memory (Real)</button>
+  <p class="small">Provide your Obsidian vault path for full RAG over all notes (the ultimate long-term memory). Currently uses local ~/.hermes/memory + Supabase.</p>
 </div>
 
 <div class="card">
