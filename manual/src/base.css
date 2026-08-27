@@ -232,3 +232,14 @@ p, li { font-size: 9pt; line-height: 1.45; }
 .commit-list { margin: 5mm 0; }
 .commit-list li { font-size: 11pt; margin-bottom: 4mm; padding-left: 13mm; }
 .commit-list li::before { font-size: 12pt; }
+
+/* ---------- página da parede ---------- */
+.parede-sub { font-size: 10pt; margin-bottom: 5mm; }
+.parede-grid { display: flex; flex-wrap: wrap; gap: 4mm; }
+.pg-block { flex: 1 0 30%; padding: 4mm; }
+.pg-block h3 { font-size: 11pt; margin-bottom: 2.5mm; }
+.pg-block ol { list-style: none; counter-reset: n; }
+.pg-block li { counter-increment: n; font-size: 7.6pt; line-height: 1.35; margin-bottom: 1.6mm; padding-left: 6.5mm; position: relative; }
+.pg-block li::before { content: counter(n); position: absolute; left: 0; top: 0; font-family: var(--f-display); font-size: 8.5pt; }
+.pg-note { font-size: 6.8pt; margin-top: 2mm; font-weight: 700; }
+.parede-foot { margin-top: 5mm; font-size: 11pt; }

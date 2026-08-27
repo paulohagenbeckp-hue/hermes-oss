@@ -15,6 +15,7 @@ THEMES = {
     "1-RETICULA": "theme-1-reticula.css",
     "2-CARTAZ": "theme-2-cartaz.css",
     "3-TINTA": "theme-3-tinta.css",
+    "DEFINITIVO": "theme-final.css",
 }
 
 def read(p):

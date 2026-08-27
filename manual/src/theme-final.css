@@ -1,0 +1,210 @@
+/* ============ DEFINITIVO — a fusão das três opções ============
+   Capa, Lei da Casa e 90 Dias: preto de tinta (Opção 3 — impacto)
+   Aberturas de capítulo: cartaz chapado nas cores da marca (Opção 2)
+   Miolo: editorial branco azul/cyan com retícula (Opção 1 — leitura)
+   Laranja: exclusivo do alerta e do NUNCA. */
+:root {
+  --f-display: 'Anton', 'Liberation Sans', sans-serif;
+  --f-text: 'Archivo', 'Liberation Sans', sans-serif;
+  --paper: #FFFFFF;
+  --ink: var(--preto);
+  --accent: var(--azul);
+  --tinta: #1C191A;
+  --panel-d: #2A2627;
+  --line-d: #4A4546;
+  --txt-d: #F4F2EE;
+  --txt-d2: #CFCACB;
+}
+
+h1 { font-weight: 400; font-size: 42pt; letter-spacing: .002em; }
+.h-big { font-weight: 400; font-size: 24pt; }
+.h-med { font-weight: 400; font-size: 17pt; }
+h3 { font-family: 'Archivo'; font-weight: 800; }
+.ph { border-bottom: 0.5mm solid currentColor; padding-bottom: 2mm; }
+
+/* ---------- cor por capítulo (cartaz) ---------- */
+.ch01 { --cc: var(--vermelho); }
+.ch02 { --cc: var(--cyan); }
+.ch03 { --cc: var(--verde); }
+.ch04 { --cc: var(--azul); }
+.ch05 { --cc: var(--vermelho); }
+.ch06 { --cc: var(--verde); }
+.ch07 { --cc: var(--cyan); }
+.ch08 { --cc: var(--azul); }
+.ch09 { --cc: var(--verde); }
+.ch10 { --cc: var(--vermelho); }
+.ch11 { --cc: var(--cyan); }
+.ch12 { --cc: var(--azul); }
+.chAB { --cc: var(--preto); }
+
+/* ---------- MIOLO BRANCO (editorial retícula + banda cartaz) ---------- */
+.kind-content { border-top: 9mm solid var(--cc); --accent: var(--cc); }
+.kind-content .ph { color: var(--cc); }
+.kind-content .h-big, .kind-content .h-med { color: var(--cc); }
+.kind-content .pf { color: var(--preto); }
+.chAB.kind-content { --accent: var(--azul); }
+.chAB.kind-content .h-big, .chAB.kind-content .h-med { color: var(--azul); }
+.kicker { color: var(--accent); }
+
+.tbl thead th { background: var(--cc, var(--azul)); color: #fff; }
+.chAB .tbl thead th { background: var(--preto); }
+.tbl tbody tr:nth-child(even) td { background: #F3F7FA; }
+.tbl tbody td { border-bottom: 0.3mm solid #DCE4EA; }
+.card { background: #F3F7FA; border-top: 1.4mm solid var(--accent); }
+.evidence { background: #F3F7FA; border-left: 1.8mm solid var(--accent); }
+.evidence.mini { background: #F8FBFD; }
+.callout { background: var(--amarelo); color: var(--preto); border-left: 1.8mm solid var(--preto); }
+.callout h3, .callout p, .callout p strong { color: var(--preto); }
+.say { background: var(--preto); color: var(--amarelo); font-family: 'Anton'; letter-spacing: .02em; }
+.regua-tag { background: var(--accent); color: #fff; }
+.tag.ok { background: var(--verde); color: #fff; }
+.tag.warn { background: var(--amarelo); color: var(--preto); }
+.tag.danger { background: var(--vermelho); color: #fff; }
+.split-b { background: #F3F7FA; }
+.tl-item { background: #F3F7FA; }
+.m.m1 { color: #8A94A6; } .m.m2 { color: var(--cyan); } .m.m3 { color: var(--azul); } .m.m4 { color: var(--verde); } .m.m5 { color: var(--laranja); }
+.swatches span { background: #EFEFEF; }
+.swatches span:nth-child(4) { background: var(--cyan); color: #fff; }
+.swatches span:nth-child(8) { background: var(--preto); color: var(--amarelo); }
+.tap { background: #E8EEF3; color: #7C8894; }
+.tap.t2 { background: var(--verde); color: #fff; }
+.sci { background: #F3F7FA; border-top: 1.4mm solid var(--azul); }
+.sci:nth-child(2) { border-top-color: var(--cyan); }
+.sci:nth-child(3) { border-top-color: var(--verde); }
+.sci:nth-child(4) { border-top-color: var(--vermelho); }
+.sci h3 { color: var(--preto); }
+.step-n, .ev-num, .kpi-n, .toc-n, .ri-n, .vi-l, .gi-n, .ch-n, .fn, .card-num { font-family: 'Anton'; }
+
+/* retícula assinatura no miolo: pontos discretos na banda do rodapé */
+.kind-content::after {
+  content: ""; position: absolute; left: 85mm; bottom: 6.5mm; width: 40mm; height: 5mm;
+  background-image: radial-gradient(var(--cc, var(--cyan)) 0.55mm, transparent 0.6mm);
+  background-size: 3mm 3mm; opacity: .5; pointer-events: none;
+}
+.chAB.kind-content::after { background-image: radial-gradient(var(--cyan) 0.55mm, transparent 0.6mm); }
+
+/* página de alerta no miolo (régua do desconto) */
+.alert-page.kind-content { border-top-color: var(--laranja); --accent: var(--laranja); }
+.alert-page.kind-content .ph { color: var(--laranja); }
+.alert-page.kind-content .h-big, .alert-page.kind-content .h-med { color: var(--laranja); }
+.alert-page.kind-content::after { background-image: radial-gradient(var(--laranja) 0.55mm, transparent 0.6mm); }
+
+/* ---------- ABERTURAS CHAPADAS (cartaz) ---------- */
+.kind-opener { background: var(--cc); --ink: #fff; color: #fff; --accent: var(--amarelo); }
+.kind-opener h1 { color: var(--amarelo); font-size: 46pt; }
+.kind-opener h3 { color: #fff; }
+.kind-opener .ph, .kind-opener .pf { color: rgba(255,255,255,.8); }
+.kind-opener .kicker { color: #fff; }
+.kind-opener .lead strong { color: var(--amarelo); }
+.kind-opener .opener-note { border-top: 0.6mm solid rgba(255,255,255,.4); padding-top: 5mm; }
+.kind-opener .card, .kind-opener .tl-item, .kind-opener .evidence { background: rgba(0,0,0,.2); }
+.kind-opener .list li::before { background: var(--amarelo); }
+.kind-opener .bar.low, .kind-opener .bar.high { background: var(--amarelo); }
+.kind-opener .mid, .kind-opener .opener-close { color: #fff; }
+/* retícula grande da abertura (assinatura opção 1) */
+.kind-opener::after {
+  content: ""; position: absolute; right: 0; top: 24mm; width: 64mm; height: 54mm;
+  background-image: radial-gradient(rgba(255,255,255,.55) 1.1mm, transparent 1.15mm);
+  background-size: 6mm 6mm; opacity: .3; pointer-events: none;
+}
+
+/* ---------- PÁGINAS DE TINTA (capa, lei da casa, 90 dias, contracapa) ---------- */
+.kind-cover, .kind-back, .ch00, .ch13 {
+  background: var(--tinta); --ink: var(--txt-d); color: var(--txt-d); --accent: var(--amarelo); --cc: var(--amarelo);
+}
+.ch00 .ph, .ch13 .ph, .kind-cover .ph { color: #A7A1A2; border-color: var(--line-d); }
+.ch00 .pf, .ch13 .pf { color: #A7A1A2; }
+.ch00 .kicker, .ch13 .kicker { color: var(--cyan); }
+.ch00 h1, .ch13 h1 { color: var(--amarelo); font-size: 46pt; }
+.ch00 .h-big, .ch00 .h-med, .ch13 .h-big, .ch13 .h-med { color: var(--amarelo); }
+.ch00 h3, .ch13 h3 { color: var(--cyan); }
+.ch00 p strong, .ch00 li strong, .ch13 p strong, .ch13 li strong { color: var(--amarelo); }
+.ch00 .lead, .ch13 .lead { color: var(--txt-d); }
+.ch00.kind-content, .ch13.kind-content { border-top: none; }
+.ch00 .tbl thead th, .ch13 .tbl thead th { background: var(--amarelo); color: var(--preto); }
+.ch00 .tbl tbody tr:nth-child(even) td, .ch13 .tbl tbody tr:nth-child(even) td { background: var(--panel-d); }
+.ch00 .tbl tbody td, .ch13 .tbl tbody td { border-bottom: 0.35mm solid var(--line-d); }
+.ch00 .card, .ch13 .card { background: var(--panel-d); border-top: 1.4mm solid var(--amarelo); }
+.ch00 .card p, .ch13 .card p { color: #E8E4E0; }
+.ch00 .card-num, .ch13 .card-num { color: var(--amarelo); }
+.ch00 .evidence, .ch13 .evidence { background: var(--panel-d); border-left: 1.8mm solid var(--cyan); }
+.ch00 .evidence p, .ch13 .evidence p { color: #E8E4E0; }
+.ch00 .ev-head, .ch13 .ev-head { color: var(--cyan); }
+.ch00 .ev-num, .ch13 .ev-num { color: var(--amarelo); }
+.ch00 .split-b, .ch13 .split-b { background: var(--panel-d); }
+.ch00 .list li::before { background: var(--amarelo); }
+.ch00 .tbl-note, .ch13 .tbl-note, .ch00 .toc-d { color: #A7A1A2; opacity: 1; }
+.ch00 .step-n { color: var(--amarelo); }
+.ch00 .opener-note { border-top: 0.4mm solid var(--line-d); padding-top: 5mm; }
+.ch00 .mid, .ch13 .mid { color: var(--txt-d); }
+/* faixa lateral de sinalização nas páginas de tinta */
+.ch00::before, .ch13::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3.5mm; background: var(--amarelo); }
+.ch13::before { background: var(--vermelho); }
+/* retícula nas páginas de tinta */
+.ch00.kind-opener::after, .ch13.kind-opener::after {
+  background-image: radial-gradient(var(--amarelo) 1.1mm, transparent 1.15mm); opacity: .22;
+}
+.ch00.kind-content::after {
+  content: ""; position: absolute; left: 85mm; bottom: 6.5mm; width: 40mm; height: 5mm;
+  background-image: radial-gradient(var(--amarelo) 0.55mm, transparent 0.6mm);
+  background-size: 3mm 3mm; opacity: .5; pointer-events: none;
+}
+/* 90 dias: acentos em vermelho */
+.ch13.kind-opener h1 { color: var(--vermelho); }
+.ch13 .ch-n { color: var(--vermelho); }
+.ch13 .kicker { color: var(--vermelho); }
+.ch13 .regua-tag { background: var(--vermelho); color: #fff; }
+.ch13.kind-opener::after { background-image: radial-gradient(var(--vermelho) 1.1mm, transparent 1.15mm); }
+.ch13 .evidence { border-left-color: var(--vermelho); }
+.ch13 .ev-head { color: var(--vermelho); }
+
+/* ---------- CAPA ---------- */
+.kind-cover::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6mm;
+  background: repeating-linear-gradient(45deg, var(--amarelo) 0 6mm, var(--tinta) 6mm 12mm); }
+.cover-top { color: var(--cyan); }
+.cover-title span { font-size: 98pt; font-weight: 400; color: var(--amarelo); }
+.cover-title span:nth-child(2) { color: transparent; -webkit-text-stroke: 0.7mm var(--amarelo); }
+.cover-title span:nth-child(3) { color: var(--cyan); }
+.cover-ret { border-left: 1.5mm solid var(--amarelo); padding-left: 5mm; }
+.cover-ret .kicker { color: var(--amarelo); }
+.cover-ret p { color: var(--txt-d); }
+.cover-sub p { color: var(--txt-d2); }
+.cover-foot { color: var(--amarelo); }
+.kind-cover::after {
+  content: ""; position: absolute; right: 0; bottom: 58mm; width: 110mm; height: 82mm;
+  background-image: radial-gradient(var(--cyan) 1.1mm, transparent 1.15mm);
+  background-size: 6mm 6mm; opacity: .3; pointer-events: none;
+}
+
+/* ---------- NUNCA — a página laranja ---------- */
+.kind-nunca { background: var(--laranja); --ink: var(--preto); color: var(--preto); }
+.kind-nunca h1 { font-size: 80pt; color: var(--preto); }
+.kind-nunca .ph, .kind-nunca .pf { color: var(--preto); border-color: var(--preto); }
+.nunca-list li { border-bottom: 0.35mm solid rgba(35,31,32,.4); padding-bottom: 2.4mm; font-weight: 600; }
+.kind-nunca::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6mm;
+  background: repeating-linear-gradient(45deg, var(--preto) 0 6mm, var(--laranja) 6mm 12mm); }
+
+/* ---------- A PÁGINA DA PAREDE ---------- */
+.kind-parede { background: var(--tinta); --ink: var(--txt-d); color: var(--txt-d); --accent: var(--amarelo); }
+.kind-parede .ph, .kind-parede .pf { color: #A7A1A2; border-color: var(--line-d); }
+.kind-parede .h-big { color: var(--amarelo); font-size: 30pt; }
+.parede-sub { color: var(--txt-d2); }
+.pg-block { background: var(--panel-d); border-top: 1.4mm solid var(--amarelo); }
+.pg-block h3 { color: var(--cyan); font-size: 12pt; font-family: 'Anton'; font-weight: 400; letter-spacing: .02em; }
+.pg-block li::before { color: var(--amarelo); }
+.pg-block li strong { color: var(--amarelo); }
+.pg-note { color: var(--amarelo); }
+.pg-nunca { border-top-color: var(--vermelho); }
+.pg-nunca h3 { color: var(--vermelho); }
+.pg-nunca li::before { color: var(--vermelho); }
+.parede-foot { color: var(--txt-d); }
+.parede-foot strong { color: var(--amarelo); }
+.kind-parede::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3.5mm; background: var(--amarelo); }
+
+/* ---------- CONTRACAPA ---------- */
+.kind-back::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 6mm;
+  background: repeating-linear-gradient(45deg, var(--amarelo) 0 6mm, var(--tinta) 6mm 12mm); }
+.kind-back h1 { color: var(--amarelo); font-size: 56pt; }
+.kind-back .back-brand { color: var(--cyan); }
+.kind-back p { color: var(--txt-d2); }
+.kind-back .back-foot { color: var(--amarelo); }
