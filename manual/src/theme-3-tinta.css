@@ -1,0 +1,108 @@
+/* ============ OPÇÃO 3 · TINTA — fundo preto de máquina, amarelo e cyan, sinalização de gráfica ============ */
+:root {
+  --f-display: 'Barlow Condensed', 'Liberation Sans', sans-serif;
+  --f-text: 'Archivo', 'Liberation Sans', sans-serif;
+  --paper: #1C191A;
+  --ink: #F4F2EE;
+  --accent: var(--amarelo);
+  --panel: #2A2627;
+  --panel2: #322E2F;
+  --line: #4A4546;
+}
+
+body { background: var(--paper); }
+h1 { font-weight: 800; font-size: 44pt; color: var(--amarelo); letter-spacing: .005em; }
+.h-big { font-weight: 800; font-size: 25pt; color: var(--amarelo); }
+.h-med { font-weight: 700; font-size: 18pt; color: var(--amarelo); }
+h3 { font-weight: 700; color: var(--cyan); font-size: 10.5pt; letter-spacing: .03em; }
+.kicker { color: var(--cyan); }
+.ph, .pf { color: #A7A1A2; }
+.ph { border-bottom: 0.4mm solid var(--line); padding-bottom: 2mm; }
+p strong, li strong { color: var(--amarelo); font-weight: 700; }
+.lead { color: #F4F2EE; }
+
+/* faixa lateral de sinalização */
+.page::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3.5mm; background: var(--amarelo); }
+.kind-opener::before { background: var(--cyan); }
+.alert-page::before { background: var(--vermelho) !important; }
+.kind-nunca::before { background: var(--preto); }
+
+/* capa — listras de sinalização */
+.kind-cover { background: var(--paper); }
+.kind-cover::before { width: 6mm; background: repeating-linear-gradient(45deg, var(--amarelo) 0 6mm, var(--preto) 6mm 12mm); }
+.cover-top { color: var(--cyan); }
+.cover-title span { font-size: 96pt; font-weight: 800; color: var(--amarelo); }
+.cover-title span:nth-child(2) { color: #F4F2EE; -webkit-text-stroke: 0.6mm var(--amarelo); color: transparent; }
+.cover-title span:nth-child(3) { color: var(--cyan); }
+.cover-ret { border-left: 1.5mm solid var(--amarelo); padding-left: 5mm; }
+.cover-sub p { color: #CFCACB; }
+.cover-foot { color: var(--amarelo); }
+
+/* aberturas */
+.kind-opener { background: var(--paper); }
+.kind-opener h1 { color: var(--cyan); }
+.kind-opener .kicker { color: var(--amarelo); }
+.kind-opener .lead strong { color: var(--cyan); }
+.kind-opener .opener-note { border-top: 0.4mm solid var(--line); padding-top: 5mm; }
+.ch13.kind-opener h1, .alert-page h1 { color: var(--vermelho); }
+.ch13.kind-opener .kicker { color: var(--vermelho); }
+.ch13 .ch-n, .ch13 .ev-num { color: var(--vermelho); }
+.alert-page .regua-tag { background: var(--vermelho); color: #fff; }
+.alert-page.kind-content .h-big, .alert-page.kind-content .h-med { color: var(--vermelho); }
+
+/* NUNCA — página amarela de advertência no meio do preto */
+.kind-nunca { background: var(--amarelo); --ink: var(--preto); color: var(--preto); }
+.kind-nunca h1 { color: var(--preto); font-size: 78pt; }
+.kind-nunca .ph, .kind-nunca .pf { color: var(--preto); border-color: var(--preto); }
+.kind-nunca .lead { color: var(--preto); }
+.kind-nunca p strong, .kind-nunca li strong { color: var(--preto); }
+.nunca-list li { border-bottom: 0.35mm solid rgba(35,31,32,.45); padding-bottom: 2.4mm; font-weight: 600; }
+
+/* contracapa */
+.kind-back { background: var(--paper); }
+.kind-back::before { width: 6mm; background: repeating-linear-gradient(45deg, var(--amarelo) 0 6mm, var(--preto) 6mm 12mm); }
+.kind-back h1 { color: var(--amarelo); font-size: 54pt; }
+.kind-back .back-brand { color: var(--cyan); }
+.kind-back p { color: #CFCACB; }
+.kind-back .back-foot { color: var(--amarelo); }
+
+/* componentes */
+.tbl thead th { background: var(--amarelo); color: var(--preto); }
+.tbl tbody td { border-bottom: 0.35mm solid var(--line); }
+.tbl tbody tr:nth-child(even) td { background: var(--panel); }
+.tbl-note { color: #A7A1A2; opacity: 1; }
+.card { background: var(--panel); border-top: 1.4mm solid var(--amarelo); }
+.card p { color: #E8E4E0; }
+.evidence { background: var(--panel); border-left: 1.6mm solid var(--cyan); }
+.evidence p { color: #E8E4E0; }
+.ev-head { color: var(--cyan); }
+.ev-num { color: var(--amarelo); }
+.callout { background: var(--amarelo); color: var(--preto); }
+.callout h3, .callout p { color: var(--preto); }
+.callout p strong { color: var(--preto); }
+.say { background: #000; color: var(--amarelo); border: 0.3mm solid var(--amarelo); font-weight: 600; }
+.regua-tag { background: var(--amarelo); color: var(--preto); }
+.tag.ok { background: var(--verde); color: #fff; }
+.tag.warn { background: var(--amarelo); color: var(--preto); }
+.tag.danger { background: var(--vermelho); color: #fff; }
+.split-b { background: var(--panel); }
+.tl-item { background: var(--panel); }
+.tl-k { color: var(--cyan); }
+.toc-d { color: #A7A1A2; opacity: 1; }
+.toc-n { color: var(--amarelo); }
+.m.m1 { color: #8C8688; } .m.m2 { color: var(--cyan); } .m.m3 { color: #7FD4F5; } .m.m4 { color: var(--verde); } .m.m5 { color: var(--amarelo); }
+.swatches span { background: var(--panel); color: #E8E4E0; border: 0.3mm solid var(--line); }
+.swatches span:nth-child(4) { background: var(--cyan); color: var(--preto); border: none; }
+.swatches span:nth-child(8) { background: #000; color: var(--amarelo); border: 0.3mm solid var(--amarelo); }
+.tap { background: var(--panel); color: #8C8688; }
+.tap.t2 { background: var(--amarelo); color: var(--preto); }
+.kpi-n { color: var(--amarelo); }
+.sci { background: var(--panel); border-top: 1.4mm solid var(--cyan); }
+.sci p { color: #E8E4E0; }
+.list li::before { background: var(--amarelo); }
+.obj-n { color: #A7A1A2; opacity: 1; }
+.bar.low { background: #5A5556; opacity: 1; }
+.bar.high { background: var(--amarelo); }
+.mixc .kicker { color: var(--amarelo); }
+.commit-list li::before { color: var(--amarelo); }
+.opener-close { color: #E8E4E0; }

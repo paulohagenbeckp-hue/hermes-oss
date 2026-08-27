@@ -1,0 +1,107 @@
+/* ============ OPÇÃO 2 · CARTAZ — chapado, tipografia gigante, um bloco de cor por capítulo ============ */
+:root {
+  --f-display: 'Anton', 'Liberation Sans', sans-serif;
+  --f-text: 'Archivo', 'Liberation Sans', sans-serif;
+  --paper: #FFFFFF;
+  --ink: var(--preto);
+  --accent: var(--azul);
+}
+
+h1 { font-weight: 400; font-size: 40pt; letter-spacing: 0; }
+.h-big { font-weight: 400; font-size: 24pt; }
+.h-med { font-weight: 400; font-size: 17pt; }
+h3 { font-family: 'Archivo'; font-weight: 800; }
+.step-n, .ev-num, .kpi-n, .toc-n, .ri-n, .vi-l, .gi-n, .ch-n, .fn, .card-num { font-family: 'Anton'; }
+
+/* cor por capítulo — cada capítulo tem a sua */
+.ch00 { --cc: var(--azul); }
+.ch01 { --cc: var(--vermelho); }
+.ch02 { --cc: var(--cyan); }
+.ch03 { --cc: var(--verde); }
+.ch04 { --cc: var(--azul); }
+.ch05 { --cc: var(--vermelho); }
+.ch06 { --cc: var(--verde); }
+.ch07 { --cc: var(--cyan); }
+.ch08 { --cc: var(--azul); }
+.ch09 { --cc: var(--verde); }
+.ch10 { --cc: var(--vermelho); }
+.ch11 { --cc: var(--cyan); }
+.ch12 { --cc: var(--azul); }
+.ch13 { --cc: var(--preto); }
+.chAB { --cc: var(--preto); }
+
+.kind-content { border-top: 10mm solid var(--cc); }
+.kind-content .ph { color: var(--cc); }
+.kind-content .h-big, .kind-content .h-med { color: var(--cc); }
+.kind-content { --accent: var(--cc); }
+.ch13.kind-content, .chAB.kind-content { --accent: var(--vermelho); }
+.ch13.kind-content .h-big, .ch13.kind-content .h-med, .chAB.kind-content .h-big, .chAB.kind-content .h-med { color: var(--preto); }
+
+/* aberturas chapadas — página inteira na cor do capítulo */
+.kind-opener { background: var(--cc); --ink: #fff; color: #fff; --accent: var(--amarelo); }
+.kind-opener h1 { color: var(--amarelo); font-size: 44pt; }
+.kind-opener h3 { color: #fff; }
+.kind-opener .ph, .kind-opener .pf { color: rgba(255,255,255,.75); }
+.kind-opener .kicker { color: #fff; }
+.kind-opener .lead strong { color: var(--amarelo); }
+.kind-opener .opener-note { border-top: 0.6mm solid rgba(255,255,255,.4); padding-top: 5mm; }
+.kind-opener .card, .kind-opener .tl-item, .kind-opener .evidence { background: rgba(0,0,0,.18); }
+.kind-opener .list li::before { background: var(--amarelo); }
+.kind-opener .bar.low, .kind-opener .bar.high { background: var(--amarelo); }
+.ch13.kind-opener { background: var(--preto); }
+.ch13.kind-opener h1 { color: var(--vermelho); }
+.ch13.kind-opener .ch-n, .ch13.kind-opener .ev-num { color: var(--vermelho); }
+
+/* capa — cartaz máximo */
+.kind-cover { background: var(--azul); color: #fff; }
+.cover-top { color: var(--cyan); }
+.cover-title span { font-size: 92pt; color: #fff; }
+.cover-title span:nth-child(1) { color: var(--amarelo); }
+.cover-title span:nth-child(3) { color: var(--cyan); }
+.cover-ret { border-left: 2mm solid var(--amarelo); padding-left: 5mm; }
+.cover-ret .kicker { color: var(--amarelo); }
+.cover-sub p { color: rgba(255,255,255,.92); }
+.cover-foot { color: var(--cyan); }
+
+/* NUNCA — mantém laranja, tipografia de cartaz */
+.kind-nunca { background: var(--laranja); --ink: var(--preto); color: var(--preto); }
+.kind-nunca h1 { font-size: 76pt; color: var(--preto); }
+.kind-nunca .ph, .kind-nunca .pf { color: var(--preto); }
+.nunca-list li { border-bottom: 0.35mm solid rgba(35,31,32,.4); padding-bottom: 2.4mm; font-weight: 600; }
+
+/* contracapa */
+.kind-back { background: var(--preto); color: #fff; }
+.kind-back h1 { color: var(--amarelo); font-size: 52pt; }
+.kind-back .back-brand { color: var(--cyan); }
+.kind-back .back-foot { color: rgba(255,255,255,.7); }
+
+/* componentes */
+.ph { border-bottom: 0.6mm solid currentColor; padding-bottom: 2mm; }
+.tbl thead th { background: var(--preto); color: #fff; }
+.kind-content .tbl thead th { background: var(--cc); }
+.ch13.kind-content .tbl thead th, .chAB.kind-content .tbl thead th { background: var(--preto); }
+.tbl tbody td { border-bottom: 0.4mm solid #E2E2E2; }
+.card { background: #F4F4F4; border-top: 1.6mm solid var(--accent); }
+.evidence { background: #F4F4F4; border-left: 2mm solid var(--accent); }
+.callout { background: var(--amarelo); color: var(--preto); }
+.callout h3, .callout p { color: var(--preto); }
+.say { background: var(--preto); color: var(--amarelo); font-family: 'Anton'; font-weight: 400; letter-spacing: .02em; }
+.regua-tag { background: var(--accent); color: #fff; }
+.tag.ok { background: var(--verde); color: #fff; }
+.tag.warn { background: var(--amarelo); color: var(--preto); }
+.tag.danger { background: var(--vermelho); color: #fff; }
+.split-b { background: #F4F4F4; }
+.tl-item { background: #F4F4F4; }
+.m.m1 { color: #9A9A9A; } .m.m2 { color: var(--cyan); } .m.m3 { color: var(--azul); } .m.m4 { color: var(--verde); } .m.m5 { color: var(--vermelho); }
+.swatches span { background: #EFEFEF; }
+.swatches span:nth-child(4) { background: var(--cyan); color: #fff; }
+.swatches span:nth-child(8) { background: var(--preto); color: var(--amarelo); }
+.tap { background: #EBEBEB; color: #8C8C8C; }
+.tap.t2 { background: var(--verde); color: #fff; }
+.sci { background: #F4F4F4; border-top: 1.6mm solid var(--azul); }
+.sci:nth-child(2) { border-top-color: var(--cyan); }
+.sci:nth-child(3) { border-top-color: var(--verde); }
+.sci:nth-child(4) { border-top-color: var(--vermelho); }
+.sci h3 { color: var(--preto); }
+.alert-page.kind-content { border-top-color: var(--vermelho); }
+.alert-page.kind-content .h-big { color: var(--vermelho); }
