@@ -15,14 +15,12 @@ h3 { font-weight: 800; color: var(--azul); }
 
 /* retícula de pontos — assinatura da opção */
 .kind-opener::after, .kind-cover::after {
-  content: ""; position: absolute; right: 0; bottom: 0; width: 90mm; height: 90mm;
+  content: ""; position: absolute; right: 0; top: 24mm; width: 64mm; height: 58mm;
   background-image: radial-gradient(var(--cyan) 1.1mm, transparent 1.15mm);
   background-size: 6mm 6mm;
-  opacity: .28; pointer-events: none;
-  z-index: 0;
+  opacity: .25; pointer-events: none;
 }
-.kind-opener > *, .kind-cover > * { position: relative; z-index: 1; }
-.kind-cover::after { width: 130mm; height: 120mm; opacity: .35; }
+.kind-cover::after { width: 110mm; height: 82mm; top: auto; bottom: 58mm; opacity: .35; }
 .alert-page.kind-opener::after { background-image: radial-gradient(var(--laranja) 1.1mm, transparent 1.15mm); }
 
 /* capa */
