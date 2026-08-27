@@ -35,10 +35,11 @@ def main():
         html = ("<!doctype html><html><head><meta charset='utf-8'>"
                 f"<style>{fonts_css}</style><style>{base}</style><style>{theme}</style>"
                 f"</head><body>{body}</body></html>")
-        html_path = os.path.join(OUT, f"opcao-{name.lower()}.html")
+        html_path = os.path.join(OUT, "definitiva.html" if name == "DEFINITIVO" else f"opcao-{name.lower()}.html")
         with open(html_path, "w", encoding="utf-8") as f:
             f.write(html)
-        pdf_path = os.path.join(OUT, f"TodoMundoVende_v3_OPCAO_{name}.pdf")
+        out_name = "TODO_MUNDO_VENDE_v3_DEFINITIVA.pdf" if name == "DEFINITIVO" else f"TodoMundoVende_v3_OPCAO_{name}.pdf"
+        pdf_path = os.path.join(OUT, out_name)
         subprocess.run([
             CHROME, "--headless=new", "--no-sandbox", "--disable-gpu",
             f"--print-to-pdf={pdf_path}", "--no-pdf-header-footer",
